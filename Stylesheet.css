@@ -1,0 +1,62 @@
+/*CSS Style Sheet*/
+
+
+/*change font color*/
+
+
+body {color:blue;}
+
+  nav {
+            background-color: #1153EE;
+            padding: 15px;
+            
+            
+        }
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 160px; /* Changes distance between links */
+}
+
+        nav a {
+            color: #FDDA0D;
+            text-decoration:underline;
+            margin-right: 20px;
+            font-family: impact;
+            font-size: 25px;
+            transition: 0.3s;
+           
+        }
+
+        nav a:hover {
+            color: #00bfff;
+        }
+ 
+
+/*change font size*/
+p{font-size: 20px; font-style: italic}
+
+/*change font type*/
+
+h1, h2 {font-family: "Impact"; font-style: italic}
+    /*This text is in italic Impact font*/
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    display: inline-block; /* Needed for transform to work smoothly */
+    transition: transform 0.3s ease;
+}
+
+a:hover {
+    transform: scale(1.3); /* Magnifies text by 30% */
+}
+
+footer{font-family:"impact"; font-style:italic}
+
+body {
+    background-color: #f5deb3; /* Change this to any color */
+    margin: 0;
+    padding: 0;
+    height: 100%;}
